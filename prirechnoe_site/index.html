@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d0f">
+  <title>Приречное — История одного места</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="grain"></div>
+  <div class="scroll-progress"><span></span></div>
+
+  <header class="nav">
+    <a class="logo" href="#top">ПРИРЕЧНОЕ</a>
+    <nav>
+      <a href="#about">О деревне</a>
+      <a href="#gallery">Фотографии</a>
+      <a href="#places">Места</a>
+      <a href="#history">История</a>
+    </nav>
+    <button class="menu" aria-label="Меню"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" data-parallax></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">АБАЙСКАЯ ОБЛАСТЬ · КАЗАХСТАН</p>
+        <h1>Приречное</h1>
+        <p class="hero-sub">История. Люди. Дом.</p>
+        <div class="hero-actions">
+          <a class="hero-btn magnetic" href="#gallery">Смотреть фотографии <span>↗</span></a>
+          <a class="hero-link" href="#about">Листайте вниз <b>↓</b></a>
+        </div>
+      </div>
+      <div class="hero-index">01 / 04</div>
+    </section>
+
+    <section class="stats-strip">
+      <div><span>01</span><b>МЕСТО</b><small>Абайская область</small></div>
+      <div><span>02</span><b>АТМОСФЕРА</b><small>Каждый день по-своему</small></div>
+      <div><span>03</span><b>ИСТОРИЯ</b><small>Продолжается сегодня</small></div>
+    </section>
+
+    <section class="now-section section">
+      <div class="section-kicker">01.5 — ПРИРЕЧНОЕ СЕЙЧАС <span class="section-line"></span></div>
+      <div class="now-grid">
+        <div class="now-copy">
+          <p class="now-label">СЕЙЧАС В ПРИРЕЧНОМ</p>
+          <div class="now-time" id="local-time">--:--</div>
+          <div class="now-date" id="local-date">Загрузка...</div>
+          <p class="now-message" id="now-message">Смотрим, какое сейчас время суток...</p>
+        </div>
+        <div class="now-orb">
+          <div class="sun-orb" id="sun-orb">
+            <div class="orb-core"></div>
+            <div class="orb-moon-crater crater-a"></div>
+            <div class="orb-moon-crater crater-b"></div>
+          </div>
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+          <div class="horizon"></div>
+        </div>
+        <div class="now-weather">
+          <div class="weather-symbol" id="weather-symbol">✦</div>
+          <div><span>АТМОСФЕРА</span><strong id="atmosphere">Тихий вечер</strong></div>
+          <div class="now-note" id="now-note">Сайт подстраивает настроение под текущее время.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="intro section">
+      <div class="section-kicker">02 — МЕСТО <span class="section-line"></span></div>
+      <div class="intro-grid">
+        <div>
+          <h2>Маленькое место,<br><em>большая история.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p>Приречное — это не просто точка на карте. Это улицы, знакомые с детства, закаты, снег, старые деревья, спортивные площадки и дома, мимо которых проходишь каждый день.</p>
+          <p class="muted">Этот сайт — небольшая цифровая история места, которое называют домом.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery section">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">03 — ФОТОГРАФИИ <span class="section-line"></span></div>
+          <h2>Приречное<br><em>в кадре.</em></h2>
+        </div>
+        <p>Настоящие фотографии<br>из жизни деревни.</p>
+      </div>
+
+      <div class="masonry">
+        <button class="photo-card tall tilt" data-image="assets/winter-park.jpg" data-title="Зимний парк">
+          <img src="assets/winter-park.jpg" alt="Зимний парк">
+          <span class="photo-label">Зимний парк</span>
+        </button>
+        <button class="photo-card wide tilt" data-image="assets/school-sunset.jpg" data-title="Вечер">
+          <img src="assets/school-sunset.jpg" alt="Здание на закате">
+          <span class="photo-label">Вечер</span>
+        </button>
+        <button class="photo-card tilt" data-image="assets/sports-field.jpg" data-title="Спортивная площадка">
+          <img src="assets/sports-field.jpg" alt="Спортивная площадка">
+          <span class="photo-label">Спорт</span>
+        </button>
+        <button class="photo-card tall tilt" data-image="assets/village-sunset.jpg" data-title="Закат над деревней">
+          <img src="assets/village-sunset.jpg" alt="Закат над деревней">
+          <span class="photo-label">Закат</span>
+        </button>
+        <button class="photo-card wide tilt" data-image="assets/evening-road.jpg" data-title="Улица вечером">
+          <img src="assets/evening-road.jpg" alt="Улица вечером">
+          <span class="photo-label">Одна из улиц</span>
+        </button>
+        <button class="photo-card tilt" data-image="assets/winter-sun.jpg" data-title="Зимнее солнце">
+          <img src="assets/winter-sun.jpg" alt="Зимнее солнце">
+          <span class="photo-label">Зимнее солнце</span>
+        </button>
+        <button class="photo-card wide tilt" data-image="assets/sunset-houses.jpg" data-title="Тёплый вечер">
+          <img src="assets/sunset-houses.jpg" alt="Дома на закате">
+          <span class="photo-label">Тёплый вечер</span>
+        </button>
+        <button class="photo-card tall tilt" data-image="assets/workout-area.jpg" data-title="Спортивная зона">
+          <img src="assets/workout-area.jpg" alt="Спортивная зона">
+          <span class="photo-label">Спортивная зона</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="places" class="places section">
+      <div class="section-kicker">04 — МЕСТА <span class="section-line"></span></div>
+      <h2>Здесь есть<br><em>куда заглянуть.</em></h2>
+      <div class="place-grid">
+        <a class="feature-card tilt" href="#gallery">
+          <img src="assets/school-sunset.jpg" alt="">
+          <div class="card-content">
+            <span>01</span><h3>Места</h3><p>Улицы, школа, парк и знакомые уголки.</p><b>Открыть →</b>
+          </div>
+        </a>
+        <a class="feature-card tilt" href="#gallery">
+          <img src="assets/workout-area.jpg" alt="">
+          <div class="card-content">
+            <span>02</span><h3>Спорт</h3><p>Площадки и места для активного отдыха.</p><b>Смотреть →</b>
+          </div>
+        </a>
+        <a class="feature-card tilt" href="#gallery">
+          <img src="assets/evening-road.jpg" alt="">
+          <div class="card-content">
+            <span>03</span><h3>Улицы</h3><p>Та самая атмосфера обычного вечера.</p><b>Перейти →</b>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="sky-section section">
+      <div class="section-kicker">05.5 — НЕБО НАД ПРИРЕЧНЫМ <span class="section-line"></span></div>
+      <div class="sky-card" id="sky-card">
+        <div class="sky-stars"></div>
+        <div class="sky-moon"></div>
+        <div class="sky-horizon"></div>
+        <div class="sky-info">
+          <span id="sky-status">СЕЙЧАС</span>
+          <h2 id="sky-title">Небо меняется вместе с деревней.</h2>
+          <p id="sky-text">Днём здесь светло, вечером всё становится золотым, а ночью остаётся только тишина и звёзды.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="tour-section section">
+      <div class="section-kicker">05.7 — ПРОГУЛКА <span class="section-line"></span></div>
+      <div class="tour-head">
+        <h2>Прогулка по<br><em>Приречному.</em></h2>
+        <p>Выбери место и отправляйся дальше.<br>Каждая точка открывает маленькую историю.</p>
+      </div>
+      <div class="tour-track">
+        <button class="tour-card tilt" data-tour="Улица" data-tourtext="Тихие улицы, знакомые дома и тот самый ритм деревни.">
+          <span>01</span><b>Улица</b><small>повседневность</small><i>↗</i>
+        </button>
+        <button class="tour-card tilt" data-tour="Природа" data-tourtext="Открытое пространство, небо и ветер — то, что невозможно передать одним фото.">
+          <span>02</span><b>Природа</b><small>пространство</small><i>↗</i>
+        </button>
+        <button class="tour-card tilt" data-tour="Вечер" data-tourtext="Когда солнце уходит ниже, привычные места становятся совершенно другими.">
+          <span>03</span><b>Вечер</b><small>атмосфера</small><i>↗</i>
+        </button>
+      </div>
+      <div class="tour-result" id="tour-result"><b>Выбери точку</b><span>Наведись или нажми на карточку.</span></div>
+    </section>
+
+    <section class="explore-section section" id="explore">
+      <div class="section-kicker">06 — ИССЛЕДОВАНИЕ <span class="section-line"></span></div>
+      <div class="explore-box">
+        <div class="explore-main">
+          <span class="explore-label">ПРОГРЕСС ИССЛЕДОВАНИЯ</span>
+          <div class="explore-number"><strong id="explore-percent">0</strong><span>%</span></div>
+          <p id="explore-text">Начни исследовать Приречное — найденные места и секреты будут запоминаться.</p>
+        </div>
+        <div class="explore-progress"><span id="explore-bar"></span></div>
+        <div class="explore-badges">
+          <div class="explore-badge" data-achievement="photo">📸 <span>Галерея</span></div>
+          <div class="explore-badge" data-achievement="tour">🚶 <span>Прогулка</span></div>
+          <div class="explore-badge" data-achievement="map">🗺️ <span>Карта</span></div>
+          <div class="explore-badge" data-achievement="sky">🌌 <span>Небо</span></div>
+          <div class="explore-badge" data-achievement="secret">🥚 <span>Секрет</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section section">
+      <div class="section-kicker">05 — КАРТА <span class="section-line"></span></div>
+      <div class="map-head">
+        <div>
+          <h2>Приречное<br><em>на карте.</em></h2>
+        </div>
+        <p>Наведите на точку — карта оживает.<br>Позже сюда можно добавить реальные координаты и места.</p>
+      </div>
+      <div class="village-map">
+        <div class="map-grid-lines"></div>
+        <div class="map-road road-a"></div>
+        <div class="map-road road-b"></div>
+        <div class="map-road road-c"></div>
+        <div class="map-river"></div>
+        <button class="map-pin pin-school" data-place="Школа" data-desc="Знакомое место в центре повседневной жизни." style="--x:29%;--y:36%"><i></i><span>Школа</span></button>
+        <button class="map-pin pin-sport" data-place="Спортивная площадка" data-desc="Место для спорта и активного отдыха." style="--x:62%;--y:47%"><i></i><span>Спорт</span></button>
+        <button class="map-pin pin-park" data-place="Парк" data-desc="Зелёный уголок для прогулок." style="--x:43%;--y:67%"><i></i><span>Парк</span></button>
+        <div class="map-center"><span>ПРИРЕЧНОЕ</span><small>ориентировочная схема</small></div>
+        <div class="map-card" id="map-card"><b>Выберите точку</b><p>Наведите курсор на одну из отметок.</p></div>
+      </div>
+    </section>
+
+    <section id="history" class="history section">
+      <div class="section-kicker">09 — ИСТОРИЯ <span class="section-line"></span></div>
+      <div class="history-grid">
+        <h2>История<br><em>ещё впереди.</em></h2>
+        <div>
+          <div class="timeline-item"><span>01</span><div><h3>Прошлое</h3><p>Здесь появятся проверенные сведения об основании и важных событиях деревни.</p></div></div>
+          <div class="timeline-item"><span>02</span><div><h3>Сегодня</h3><p>Фотографии, места, люди и события современного Приречного.</p></div></div>
+          <div class="timeline-item"><span>03</span><div><h3>Будущее</h3><p>Сайт будет постепенно пополняться историями и материалами.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="quote-bg"></div>
+      <div class="quote-content">
+        <span>ПРИРЕЧНОЕ</span>
+        <h2>У каждого места<br>есть своя история.</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">ПРИРЕЧНОЕ</div>
+    <p>Цифровая история одного места.</p>
+    <span>© 2026</span>
+  </footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="lightbox-prev" aria-label="Предыдущее">‹</button>
+    <button class="lightbox-close" aria-label="Закрыть">×</button>
+    <img src="" alt="">
+    <div class="lightbox-title"></div>
+    <button class="lightbox-next" aria-label="Следующее">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-mark">ПРИРЕЧНОЕ</div>
+    <div class="footer-credit">by <b>Maksim</b> and <b>ChatGPT</b></div>
+    <div class="footer-line"></div>
+    <small>Сделано с любовью к месту, которое хочется сохранить.</small>
+  </footer>
+  <script src="script.js"></script>
+<div class="secret-toast" id="secret-toast"><span>🥚</span><div><b>СЕКРЕТ НАЙДЕН</b><small>Ты нашёл пасхалку Приречного.</small></div></div>
+</body>
+</html>
